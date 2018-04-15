@@ -1,11 +1,5 @@
 # TBDChat
 
-![TBDChat][TBDChat1]
-![TBDChat][TBDChat2]
-
-[TBDChat1]: http://i.imgur.com/lGuTIT2.jpg
-[TBDChat2]: http://i.imgur.com/2QfQJIA.jpg
-
 ### Client Features
 
 - Clean NCurses Interface
